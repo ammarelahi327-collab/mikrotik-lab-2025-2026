@@ -1,0 +1,2 @@
+[mikrotik]
+chr ansible_host=10.155.204.101 ansible_user=admin ansible_password=1122 ansible_network_os=routeros ansible_connection=network_cli
